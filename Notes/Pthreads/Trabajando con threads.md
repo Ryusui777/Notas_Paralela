@@ -31,7 +31,6 @@ void * hilo_haga(void* rank);
 ```
 - **return:** void*, si la función devuelve algo debe de devolverlo como void*
 - **rank:** void*, parámetros para la función también se pasan por medio de un void*.
-
 ### Hay que compilar la biblioteca
 ```sh
 gcc ... -lptrhead
